@@ -1,7 +1,10 @@
 ## 个人备份（致力于在一个网页上完成我的重置计划）
 ## win
 > [windows系统](https://www.fenxm.com/system)  2024123
-> > 应用下载
+1. 应用下载
+2. smb共享 添加权限everyone
+3. 远程控制
+
 ## samsung
 1. 验机（外观-基本功能测试）
 2. 刷机 
